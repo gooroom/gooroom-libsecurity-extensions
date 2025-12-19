@@ -1,3 +1,9 @@
+gooroom-libsecurity-extensions (5.0.0+grm5~alpha1) UNRELEASED; urgency=medium
+
+  * Update version to gooroom-5.0 alpha1 release
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Fri, 19 Dec 2025 15:22:15 +0900
+
 gooroom-libsecurity-extensions (0.1.7+grm3u1) unstable; urgency=medium
 
   [ ultract ]
