@@ -1,0 +1,4 @@
+gooroom-libsecurity-extensions source: no-nmu-in-changelog
+gooroom-libsecurity-extensions source: source-nmu-has-incorrect-version-number
+gooroom-libsecurity-extensions source: latest-debian-changelog-entry-without-new-date
+gooroom-libsecurity-extensions source: unknown-field Original-Maintainer
