@@ -1,3 +1,11 @@
+gooroom-libsecurity-extensions (5.0.1+grm5u1) gooroom-5.0; urgency=medium
+
+  * [#1502] Ship /usr/share/doc/gooroom-libsecurity-extensions/copyright
+    (xsm.so: MIT, based on X.org-Security-Module) so SBoM tools can read
+    the package license.
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Tue, 13 Oct 2026 09:55:09 +0900
+
 gooroom-libsecurity-extensions (5.0.0+grm5u1) gooroom-5.0; urgency=medium
 
   * local package: Release for gooroom-5.0
